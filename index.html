@@ -145,7 +145,7 @@ body{transition:none}body[data-room="0"]{background:var(--c0);color:#fff3ee}body
 <rect x="222" y="318" width="122" height="38" rx="19" fill="#5c1849"/><path d="M283 326v15m-7-6l7 7 7-7" stroke="#fff3ee" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="222" y="262" width="122" height="12" rx="6" fill="#ecd3d0"/><rect x="222" y="262" width="82" height="12" rx="6" fill="#ff7d63"/>
 <g fill="none" stroke="#5c1849" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"><path d="M142 150c24-22 50-28 76-22M424 124c-24-18-48-18-76 0M438 278c-32 14-60-10-90-60"/></g>
 <g><image href="img/kagaj.png" x="62" y="126" width="92" height="92" clip-path="inset(0 round 24px)"/><image href="img/relay.png" x="420" y="78" width="84" height="84" clip-path="inset(0 round 22px)"/><image href="img/timepass.png" x="424" y="232" width="98" height="98" clip-path="inset(0 round 25px)"/></g></svg></div></div>
-<div id="apps"><div class="band light"><p class="empty">Apps and games to download will be here soon.</p></div></div>
+<div id="shelf"><div class="band light"><p class="empty">Apps and games to download will be here soon.</p></div></div>
 <div class="band light"><div class="in"><h2>How to install</h2><ol class="how"><li><i>1</i><h3>Download</h3><p class="soft">Tap the download button on your Android phone. If the browser asks, choose to keep the file.</p></li><li><i>2</i><h3>Allow it once</h3><p class="soft">Open the file. Your phone may ask to allow installs from your browser, because the app isn’t from the Play Store.</p></li><li><i>3</i><h3>Install and open</h3><p class="soft">Tap Install, then Open. To update later, download again and install over the old one.</p></li></ol></div></div>
 <div class="band end"><div class="in"><nav class="go" aria-label="Explore more"><a class="drop d2" draggable="false" href="#blog">My blog</a><a class="drop d0" draggable="false" href="#portfolio">My<br>portfolio</a></nav></div></div></section>
 <style>
@@ -194,7 +194,7 @@ const pics=/^img\/[\w.-]+$/,hex=/^#[0-9a-f]{6}$/i,NS='http://www.w3.org/2000/svg
 const img=(u,alt)=>{const i=el('img');if(pics.test(u))i.src=u;i.alt=alt||'';i.loading='lazy';i.draggable=false;return i};
 const use=id=>{const v=document.createElementNS(NS,'svg'),u=document.createElementNS(NS,'use');u.setAttribute('href','#'+id);v.setAttribute('aria-hidden','true');v.append(u);return v};
 const shelf=()=>{const L=(data.apps||[]).filter(o=>safe(o.link));if(!L.length)return;
-$('#apps').replaceChildren(...L.map(o=>{const b=el('div','band app'),n=el('div','in'),f=el('div','info'),w=el('div','who'),t=el('div');b.id='app-'+o.id;
+$('#shelf').replaceChildren(...L.map(o=>{const b=el('div','band app'),n=el('div','in'),f=el('div','info'),w=el('div','who'),t=el('div');b.id='app-'+o.id;
 if(hex.test(o.color))b.style.setProperty('--ac',o.color);const[l,k]=o.tint||[];if(hex.test(l)&&hex.test(k))b.style.setProperty('--ta',`light-dark(${l},${k})`);
 t.append(el('h2','',o.name),el('span','soft',(o.native?o.native+', ':'')+(o.kind||'App').toLowerCase()));if(o.native)t.lastChild.lang='ne';w.append(img(o.icon),t);
 const u=el('ul','feat2');u.append(...(o.features||[]).map(x=>el('li','',x)));

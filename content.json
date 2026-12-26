@@ -1,0 +1,130 @@
+{
+  "portfolio": [],
+  "apps": [
+    {
+      "id": "kagaj",
+      "name": "Kagaj",
+      "native": "कागज",
+      "kind": "App",
+      "version": "1.3",
+      "size": "305 KB",
+      "android": "Android 7 or newer",
+      "color": "#007F59",
+      "tint": [
+        "#e6f4ee",
+        "#10291f"
+      ],
+      "icon": "img/kagaj.png",
+      "link": "https://github.com/mukuldev99/downloads/releases/download/apps/kagaj.apk",
+      "text": "Know what to take before you go to a government office in Nepal. Answer a few questions and Kagaj gives you the right list of papers.",
+      "features": [
+        "23 services, from birth registration to passports",
+        "Cost, time and steps for each one",
+        "A checklist for every family member",
+        "Expiry dates for your licence, bluebook and passport",
+        "BS and AD date converter",
+        "In English and Nepali, with no account needed"
+      ],
+      "note": "Kagaj is not a government app. Each guide says whether it was checked against official pages.",
+      "shots": [
+        [
+          "img/kagaj-1.webp",
+          "Kagaj welcome screen listing what the app does"
+        ],
+        [
+          "img/kagaj-2.webp",
+          "List of services such as birth and marriage registration"
+        ],
+        [
+          "img/kagaj-3.webp",
+          "Passport guide with questions and papers to take"
+        ]
+      ]
+    },
+    {
+      "id": "relay",
+      "name": "Relay",
+      "kind": "App",
+      "version": "1.1.1",
+      "size": "30.2 MB",
+      "android": "Android 8 or newer",
+      "color": "#2F5D62",
+      "tint": [
+        "#ffffff",
+        "#1b0917"
+      ],
+      "icon": "img/relay.png",
+      "link": "https://github.com/mukuldev99/downloads/releases/download/apps/Relay.apk",
+      "text": "A simple to-do app for planning your day and keeping your lists in order. It works offline, and you can use it as a guest.",
+      "features": [
+        "My Day, to plan just today",
+        "Lists, groups, steps and priorities",
+        "Reminders and repeating tasks",
+        "Notes, photos and PDFs on a task",
+        "Calendar with English and Nepali dates",
+        "A home screen widget"
+      ],
+      "note": "As a guest, your tasks stay only on your phone, so uninstalling the app deletes them.",
+      "art": "relay"
+    },
+    {
+      "id": "timepass",
+      "name": "Timepass Express",
+      "kind": "Game",
+      "version": "1.0",
+      "size": "578 KB",
+      "android": "Android 8 or newer",
+      "color": "#D81E2C",
+      "tint": [
+        "#fff1cc",
+        "#33182b"
+      ],
+      "icon": "img/timepass.png",
+      "link": "https://github.com/mukuldev99/downloads/releases/download/apps/timepassExp.apk",
+      "text": "Bored? Press the horn. Fifty-two tiny Nepali games packed into one painted truck, from Mechi to Mahakali, with no hurry at all.",
+      "features": [
+        "Momo folding, tole cricket, kite fights and Bagh-Chal",
+        "Most games take only a few minutes",
+        "A new three-stop trip every day",
+        "Finish games to paint your own truck",
+        "Rules in English and Nepali",
+        "No internet needed"
+      ],
+      "shots": [
+        [
+          "img/timepass-1.webp",
+          "Timepass Express home screen, a painted truck covered in game pictures"
+        ],
+        [
+          "img/timepass-2.webp",
+          "Tole cricket game in a narrow lane"
+        ],
+        [
+          "img/timepass-3.webp",
+          "Tempo driving game on a busy road"
+        ]
+      ]
+    }
+  ],
+  "blog": [
+    {
+      "id": "gym-again",
+      "title": "I started the gym again. Full focus. Like last time, haha",
+      "date": "2026-12-26",
+      "tag": "Daily",
+      "cover": "gym",
+      "summary": "New playlist, same me. Day one went great. Then came day two, and the stairs.",
+      "text": "Big news. I started the gym again. This time I’m serious.\n\nYes, I said that last time too. And the time before that. But last time I didn’t have this playlist.\n\n## A short history of my focus\n\nLast time I also had full focus. I bought the shoes. I bought the bottle. I told everyone. I went for one full week like a champion.\n\nThen it rained one evening. I said, “I’ll go tomorrow.”\n\nThat tomorrow took a few months.\n\n## Day one\n\nI walked in like I owned the place. Then I forgot how half the machines work. I repair machines for a living, and I stood in front of the leg press reading the sticker like it was a service manual.\n\nI picked up a dumbbell with confidence. I put it back with respect. Then I took the smaller one, looked around, and acted like that was the plan all along.\n\nThere’s always one guy who lifts the whole gym and doesn’t even make a sound. Meanwhile I was making the sound of an old door, and I was only stretching.\n\nThe trainer came over and asked,\n\n“First time here?”\n\nBrother. I have a membership card from last time. It’s basically an antique.\n\n## Day two\n\nNobody warns you about day two. Day one is easy, day one is all motivation. On day two, my legs stopped taking my calls.\n\nStairs? Enemy. Sitting down? A full project, with planning. I sneezed and found a muscle I didn’t know I had.\n\nI dropped my pen at one point. It lives on the floor now. We had a good run.\n\n## The new rules\n\nSo this time I made some simple rules.\n\nGo, even if it’s only for a short time. No more “I’ll start on Monday”, because Monday has never helped me once. And no checking the mirror after one workout. Nothing has happened yet. I checked. Twice.\n\nWill I still be going next month? I really think so. I have focus this time.\n\nLike last time.\n\nHaha. See you in the next update, if I can lift my arms to type it."
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "I watched Avengers: Doomsday and I have questions",
+      "date": "2026-12-26",
+      "tag": "Movies",
+      "cover": "movie",
+      "spoilers": true,
+      "summary": "Not what I expected, no civilians anywhere, and I still don’t get Doom’s powers. But that Odin scene? Wow.",
+      "text": "I watched Avengers: Doomsday yesterday, and honestly, it wasn’t what I expected.\n\nI was ready for the usual Avengers stuff: people running through the streets, someone getting saved from a falling building. There’s almost none of that here. No civilians, only superheroes. Avengers, X-Men, the Fantastic Four, the Thunderbolts crew, all in one movie. I’m a middle-level fan. I’ve seen the movies, I don’t know every comic. So yes, some of it went over my head.\n\n## Okay, but how did Doom get so strong?\n\nThe basic story is simple. Worlds are crashing into each other, only a few are left, and Doctor Doom wants to build one new world and rule it.\n\nHis reason is actually sad. Remember Steve going back to live with Peggy at the end of Endgame? Later they had to escape to another universe, and their arrival set off the accident that killed Doom’s wife and son. So that sweet ending we all loved is part of why this whole mess started.\n\nWhat I still don’t know is how he got those powers. He says he stole them from strong beings across the multiverse. Fine. But where did all the magic come from in the first place? The movie never really tells you.\n\n## Spider-Man, awesome as always\n\nTobey Maguire is back! And then the movie does that to him, right at the start. Not fair.\n\nLater you find Tom Holland’s Spider-Man too, frozen in Doom’s vault with the other heroes he collected. Even with so little time, the Spider-Man part was awesome. It always is.\n\n## Steve and Thor carried it\n\nSteve Rogers and Thor were great here. Steve is a dad now, and he can’t lift Thor’s hammer anymore. A small moment, but it says a lot.\n\nAnd Thor. He prays to his father, Odin’s voice answers, and he gets the full power of Odin, yellow lightning and all. That scene was just wow. For a minute I really thought he had Doom.\n\nThen he pulls off the mask and sees that face.\n\n“Stark?”\n\nTony??? That was greatttt. One second of shock, and that’s all Doom needs. Thor is gone.\n\nAfter that it only gets darker. Doom takes Steve’s son, James, to finish his spell. The last two worlds collide, and Doom wins. He really wins. He gets his new world, Battleworld, and sits there like a god. We also lose Loki, Scott and Cyclops along the way.\n\n## And then that ending\n\nJust when it feels like everything is over, a pod crashes on Battleworld. It says “Stark Solutions” on it. Inside is another Tony.\n\nWTF!!!\n\nSo Doom has Tony’s face, and now there’s a real Tony too? Or some other Tony? I have no idea, and I love it.\n\nOh, and Red Hulk riding a dinosaur. Haha. I don’t even need an explanation for that one.\n\nSo no, it wasn’t the movie I expected. It was great anyway. More to come, and I can’t wait."
+    }
+  ]
+}

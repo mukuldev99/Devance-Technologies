@@ -1,16 +1,42 @@
-# React + Vite
+# Mukul Dev
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal website: portfolio, apps and games, and blog.
 
-Currently, two official plugins are available:
+Live at https://mukuldev99.github.io/Devance-Technologies/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## How it works
 
-## React Compiler
+Plain HTML, CSS and JavaScript. There is nothing to install or build. GitHub Pages serves the `master` branch as it is.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| File | What it holds |
+|---|---|
+| `index.html` | The whole site, including the portfolio text |
+| `content.json` | Blog posts, apps and games |
+| `img/` | App icons and screenshots |
 
-## Expanding the ESLint configuration
+## Add a blog post
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Add an entry at the **top** of `"blog"` in `content.json`:
+
+```json
+{
+  "id": "short-name",
+  "title": "Title of the post",
+  "date": "2027-01-05",
+  "tag": "Weekly",
+  "summary": "One line for the list.",
+  "text": "First paragraph.\n\n## A heading\n\nSecond paragraph."
+}
+```
+
+The `id` becomes the post's link, so don't change it later. `cover` and `spoilers` are optional.
+
+## Update an app
+
+Replace the APK in the [downloads release](https://github.com/mukuldev99/downloads/releases/tag/apps) using the same file name, then change `version` and `size` in `content.json`.
+
+## Preview on your computer
+
+Run `python -m http.server` in this folder and open http://localhost:8000.
+
+The previous version of this site is on the `old-site` branch.

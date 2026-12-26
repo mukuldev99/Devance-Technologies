@@ -93,7 +93,7 @@ body{transition:none}body[data-room="0"]{background:var(--c0);color:#fff3ee}body
 .tag{justify-self:start;align-self:start;font-weight:600;font-size:16px;line-height:1;padding:11px 16px 8px;border-radius:99px;background:var(--c2);color:var(--dark)}.tag.old{background:none;color:inherit;border:1px solid currentColor}
 .int{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,3.500vw,52px);margin-top:20px}.int p{margin-top:4px}.sub{margin-top:clamp(36px,4.500vw,60px)!important;font:500 clamp(24px,2.400vw,32px)/1.2 var(--display)!important;word-spacing:.12em}
 .say a{font:400 clamp(21px,3.2vw,40px)/1.3 var(--display);text-underline-offset:8px;text-decoration-thickness:1px}.say p{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:14px}.say p a{font:500 18px/1 Mukta,sans-serif;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:5px}
-.port .end{padding-block:clamp(48px,6vw,84px) clamp(28px,4vw,48px)}.port .go{margin-top:24px}
+.count{margin-top:28px;font-size:15px;opacity:.8}.port .end{padding-block:clamp(48px,6vw,84px) clamp(28px,4vw,48px)}.port .go{margin-top:24px}
 @media(max-width:899px){.hero .in,.top2,.duo{grid-template-columns:minmax(0,1fr)}.hero .pic{max-width:520px}.rail{grid-template-columns:1fr;gap:0}.rail li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 20px;padding-bottom:26px}.rail i{width:56px;height:56px;grid-row:1/3;margin:0}.rail li:not(:last-child)::before{left:27px;top:28px;width:3px;height:100%}.rail h3{align-self:end}.mach,.int{grid-template-columns:repeat(2,minmax(0,1fr))}
 .flow{grid-template-columns:minmax(0,1fr);justify-items:center;gap:0}.flow .n{width:100%;max-width:440px}.flow .a:not(.me){width:3px;height:26px}.flow .me{margin-block:10px}}
 @media(max-width:599px){.mach,.int,.facts{grid-template-columns:minmax(0,1fr)}.mach div{padding-bottom:22px}.edu li{grid-template-columns:minmax(0,1fr);gap:12px}}
@@ -126,7 +126,7 @@ body{transition:none}body[data-room="0"]{background:var(--c0);color:#fff3ee}body
 <div class="band light" data-list="portfolio" hidden></div>
 
 <div class="band end"><div class="in"><div class="say"><h2>Get in touch</h2><p style="margin-top:18px"><a href="mailto:dev.mukul96@gmail.com" style="font:400 clamp(21px,3.2vw,38px)/1.3 var(--display)">dev.mukul96@gmail.com</a></p><p><a href="https://github.com/mukuldev99">GitHub</a><a href="https://www.facebook.com/mukuldev99">Facebook</a></p></div>
-<nav class="go" aria-label="Explore more"><a class="drop d1" draggable="false" href="#apps">My apps<br>and games</a><a class="drop d2" draggable="false" href="#blog">My blog</a></nav></div></div></section>
+<nav class="go" aria-label="Explore more"><a class="drop d1" draggable="false" href="#apps">My apps<br>and games</a><a class="drop d2" draggable="false" href="#blog">My blog</a></nav><p class="count">Visits are counted anonymously, without cookies.</p></div></div></section>
 <style>
 .port.shop .hero h1{font-size:clamp(46px,6.8vw,96px)}.shop .hero .lead{max-width:26ch}.shop .hero .pic{max-width:480px;justify-self:end}.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.jump button{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:6px 20px 6px 7px;border:0;border-radius:99px;background:rgb(255 243 238/.55);color:var(--dark);font:600 17px/1 Mukta,sans-serif;cursor:pointer;transition:background .3s}.jump button:hover{background:#fff3ee}.jump img{width:40px;height:40px;border-radius:12px}
 .app{--dot:light-dark(var(--ac),var(--c1));background:var(--ta);color:var(--ink)}.app .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,5vw,76px);align-items:center}.app:nth-child(even) .info{order:2}
@@ -147,7 +147,7 @@ body{transition:none}body[data-room="0"]{background:var(--c0);color:#fff3ee}body
 <g><image href="img/kagaj.png" x="62" y="126" width="92" height="92" clip-path="inset(0 round 24px)"/><image href="img/relay.png" x="420" y="78" width="84" height="84" clip-path="inset(0 round 22px)"/><image href="img/timepass.png" x="424" y="232" width="98" height="98" clip-path="inset(0 round 25px)"/></g></svg></div></div>
 <div id="shelf"><div class="band light"><p class="empty">Apps and games to download will be here soon.</p></div></div>
 <div class="band light"><div class="in"><h2>How to install</h2><ol class="how"><li><i>1</i><h3>Download</h3><p class="soft">Tap the download button on your Android phone. If the browser asks, choose to keep the file.</p></li><li><i>2</i><h3>Allow it once</h3><p class="soft">Open the file. Your phone may ask to allow installs from your browser, because the app isn’t from the Play Store.</p></li><li><i>3</i><h3>Install and open</h3><p class="soft">Tap Install, then Open. To update later, download again and install over the old one.</p></li></ol></div></div>
-<div class="band end"><div class="in"><nav class="go" aria-label="Explore more"><a class="drop d2" draggable="false" href="#blog">My blog</a><a class="drop d0" draggable="false" href="#portfolio">My<br>portfolio</a></nav></div></div></section>
+<div class="band end"><div class="in"><nav class="go" aria-label="Explore more"><a class="drop d2" draggable="false" href="#blog">My blog</a><a class="drop d0" draggable="false" href="#portfolio">My<br>portfolio</a></nav><p class="count">Visits are counted anonymously, without cookies.</p></div></div></section>
 <style>
 .port.jour .hero h1:not(.long){font-size:clamp(50px,8vw,112px)}.jour .hero .lead{max-width:24ch}.jour .hero .pic{max-width:470px;justify-self:end}
 .port.jour .hero{padding-bottom:clamp(30px,4vw,52px)}.cover{display:block;overflow:clip;border-radius:24px;aspect-ratio:64/42;background:var(--c0)}.cover svg{display:block;width:100%;height:100%}
@@ -167,9 +167,9 @@ body{transition:none}body[data-room="0"]{background:var(--c0);color:#fff3ee}body
 <path d="M306 146c30-7 60-8 90-5M306 172c30-7 60-8 90-5" stroke="#d9b6b6" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M304 214c10-16 18-14 15 0s8 13 14 1 14-11 12 0 6 10 13 1" stroke="#5c1849" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M214 324v34l10-9 10 9v-32z" fill="#ff7d63"/></g>
 <g transform="translate(358 209) rotate(38)"><path d="M0 0l-11-28h22z" fill="#fff3ee"/><path d="M0 0l-4-10h8z" fill="#2b0d23"/><path d="M-11-28h22v-112h-22z" fill="#ff7d63"/><path d="M3-28h8v-112H3z" fill="#df6249"/><path d="M-11-140h22v-10h-22z" fill="#fff3ee"/><path d="M-11-150h22v-14a11 11 0 00-22 0z" fill="#5c1849"/></g>
 <path d="M494 280h12a22 22 0 010 44h-14" fill="none" stroke="#7a2a64" stroke-width="10"/><path d="M424 262h74v58a28 28 0 01-28 28h-18a28 28 0 01-28-28z" fill="#7a2a64"/><path d="M480 262h18v58a28 28 0 01-28 28h-8c12-4 18-14 18-28z" fill="#5c1849"/><ellipse cx="461" cy="262" rx="37" ry="9" fill="#c8663a"/><path d="M448 240c-8-10 8-16 0-28M472 240c-8-10 8-16 0-28" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/></svg></div></div>
-<div class="band light" style="flex:1"><div class="in" id="posts"><p class="empty">My first post will be here soon.</p></div></div><div class="band end"><div class="in"><nav class="go" aria-label="Explore more"><a class="drop d0" draggable="false" href="#portfolio">My<br>portfolio</a><a class="drop d1" draggable="false" href="#apps">My apps<br>and games</a></nav></div></div></section>
+<div class="band light" style="flex:1"><div class="in" id="posts"><p class="empty">My first post will be here soon.</p></div></div><div class="band end"><div class="in"><nav class="go" aria-label="Explore more"><a class="drop d0" draggable="false" href="#portfolio">My<br>portfolio</a><a class="drop d1" draggable="false" href="#apps">My apps<br>and games</a></nav><p class="count">Visits are counted anonymously, without cookies.</p></div></div></section>
 <section class="room d2 port jour" data-view="post" hidden><div class="band hero"><div class="in"><a class="home" href="#blog"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3L5 9l6 6"/></svg>My blog</a><div><div class="meta" id="pm"></div><h1 tabindex="-1" id="pt" class="long"></h1></div><span class="cover" id="pc"></span></div></div>
-<div class="band light" style="flex:1"><article class="art" id="pb"></article><div class="more2" id="pn"></div></div><div class="band end"><div class="in"><nav class="go" aria-label="Explore more"><a class="drop d0" draggable="false" href="#portfolio">My<br>portfolio</a><a class="drop d1" draggable="false" href="#apps">My apps<br>and games</a></nav></div></div></section>
+<div class="band light" style="flex:1"><article class="art" id="pb"></article><div class="more2" id="pn"></div></div><div class="band end"><div class="in"><nav class="go" aria-label="Explore more"><a class="drop d0" draggable="false" href="#portfolio">My<br>portfolio</a><a class="drop d1" draggable="false" href="#apps">My apps<br>and games</a></nav><p class="count">Visits are counted anonymously, without cookies.</p></div></div></section>
 </main>
 
 <script>
@@ -224,7 +224,12 @@ const find=h=>(data.blog||[]).find(p=>'post-'+p.id===h);
 const slug=()=>{const h=location.hash.slice(1),m=h.startsWith('post-');return m?(find(h)?h:'blog'):h in IDX&&h!=='post'?h:'welcome'};
 const vn=s=>s.startsWith('post-')?'post':s,body=document.body;let cur='welcome';
 const show=s=>{cur=s;if(vn(s)==='post')read(find(s));
-$$('[data-view]').forEach(v=>v.hidden=v.dataset.view!==vn(s));if(vn(s) in IDX)body.dataset.room=IDX[vn(s)];else delete body.dataset.room;scrollTo(0,0);anchors()};
+$$('[data-view]').forEach(v=>v.hidden=v.dataset.view!==vn(s));if(vn(s) in IDX)body.dataset.room=IDX[vn(s)];else delete body.dataset.room;scrollTo(0,0);anchors();seen()};
+/* ---------- Anonymous visit counter: page, rough place and device. No cookies. ---------- */
+const hit=page=>{try{if(!/(^|\.)mukuldev\.com\.np$|\.workers\.dev$|^localhost$/.test(location.hostname)||localStorage.getItem('not-counted')==='1')return}catch{}
+try{navigator.sendBeacon('/api/hit',JSON.stringify({page,from:document.referrer}))}catch{}};
+let counted='',wait;const seen=()=>{clearTimeout(wait);wait=setTimeout(()=>{if(cur!==counted&&!document.hidden)hit(counted=cur)},900)};
+document.addEventListener('visibilitychange',seen);document.addEventListener('click',e=>{const a=e.target.closest('.dl');if(a)hit('download-'+a.closest('.app').id.slice(4))});
 const arrive=()=>{body.classList.remove('enter');body.offsetWidth;body.classList.add('enter');$(`[data-view=${vn(cur)}] h1`).focus({preventScroll:true})};
 
 /* ---------- Liquid ----------
@@ -296,7 +301,7 @@ $$('.drop').forEach(a=>{const i=+a.className.match(/d(\d)/)[1];a.onpointerenter=
 
 const plain=()=>{ok=false;fl=null;body.classList.add('plain');body.classList.remove('wait');$$('.drop').forEach(a=>a.style.transform='');cv.style.visibility='hidden'};
 ok=setup();if(ok){cols();const re=()=>{cols();run()};const mo=new MutationObserver(re);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',re);cv.addEventListener('webglcontextlost',plain)}else plain();
-const first=slug();if(first!=='welcome')show(first);else anchors();
+const first=slug();if(first!=='welcome')show(first);else{anchors();seen()}
 size();if(ok){homes();const on=D.filter(d=>d.a),n=on.length||1,mx=on.reduce((s,d)=>s+d.hx,0)/n,my=on.reduce((s,d)=>s+d.hy,0)/n;D.forEach(d=>{d.x=mx;d.y=my})}
 fetch('content.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{data=d;fill();const s=slug();if(s!==cur){show(s);if(ok)well();run()}}).catch(()=>{});
 }

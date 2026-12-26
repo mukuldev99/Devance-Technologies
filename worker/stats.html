@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Visitors</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&family=Mukta:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0917);--ink:light-dark(#2b0d23,#ffeee8);--soft:light-dark(#6d5566,#cbb1c2);--line:light-dark(#eadfe6,#43253b);--wash:light-dark(#f6eef4,#2b1325);--plum:light-dark(#5c1849,#c77bb0);--head:light-dark(#5c1849,#86306b);--display:"Reem Kufi",Mukta,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Mukta,system-ui,sans-serif}
+h1,h2{font-family:var(--display);font-weight:500;line-height:1.1;margin:0;word-spacing:.12em}h2{font-size:25px;margin-bottom:12px}p{margin:0}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}[hidden]{display:none!important}
+.in{max-width:1180px;margin-inline:auto;padding-inline:clamp(16px,4vw,48px)}
+header{background:var(--head);color:#fff3ee;padding-block:28px 34px}header h1{font-size:clamp(34px,5vw,54px)}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 36px;margin-top:26px}.big div{border-top:1px solid rgb(255 243 238/.35);padding-top:12px}.big b{display:block;font:500 clamp(38px,6vw,66px)/1 var(--display);font-variant-numeric:tabular-nums}.big span{display:block}.big small{font-size:15px;opacity:.85}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-block:26px 30px}nav button{min-height:44px;padding:3px 18px 0;border:0;border-radius:99px;background:var(--wash);color:inherit;font:500 16px Mukta,sans-serif;cursor:pointer}nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#chart{display:block;width:100%;height:230px}#chart text{fill:var(--soft);font:14px Mukta,sans-serif}#tip{min-height:26px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(28px,5vw,72px);margin-block:44px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:7px 0}.row b{font-weight:600;font-variant-numeric:tabular-nums}.row i{grid-column:1/-1;height:7px;border-radius:9px;background:var(--wash)}.row i::before{content:"";display:block;height:100%;width:var(--w);border-radius:9px;background:var(--c,#ff7d63)}
+.none{color:var(--soft)}table{width:100%;border-collapse:collapse;font-size:16px}th{text-align:start;font-weight:500;color:var(--soft)}td,th{padding:9px 14px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+footer{border-top:1px solid var(--line);margin-top:44px;padding-block:22px 48px;color:var(--soft);font-size:16px}footer p{max-width:75ch}label{display:inline-flex;gap:10px;align-items:center;min-height:44px;color:var(--ink);cursor:pointer}input{width:20px;height:20px;accent-color:#5c1849}
+@media(max-width:719px){.grid{grid-template-columns:minmax(0,1fr)}.big{gap:12px 16px}thead{display:none}tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:0}td:nth-child(2),td:nth-child(4){text-align:end}td:nth-child(n+3){color:var(--soft)}td:nth-child(5){grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>Visitors</h1><div class="big"><div><b id="n0">–</b><span>today</span><small id="v0"></small></div><div><b id="n7">–</b><span>last 7 days</span><small id="v7"></small></div><div><b id="na">–</b><span>in total</span><small id="va"></small></div></div></div></header>
+<main class="in">
+<nav id="range" aria-label="Period"><button data-d="1" aria-pressed="false">Today</button><button data-d="7" aria-pressed="false">7 days</button><button data-d="30" aria-pressed="true">30 days</button><button data-d="365" aria-pressed="false">1 year</button><button data-d="all" aria-pressed="false">All time</button></nav>
+<p id="msg" role="status">Loading your visits…</p>
+<div id="out" hidden>
+<section><h2>Visitors each day</h2><svg id="chart" role="img" aria-label="Visitors each day"></svg><p id="tip"></p></section>
+<div class="grid"><section><h2>Cities</h2><div id="cities"></div></section><section><h2>Countries</h2><div id="countries"></div></section><section><h2>Pages opened</h2><div id="pages"></div></section><section><h2>Download clicks</h2><div id="downloads"></div></section><section><h2>Came from</h2><div id="sources"></div></section><section><h2>Devices</h2><div id="devices"></div></section></div>
+<section><h2>Latest visits</h2><table><thead><tr><th>Page</th><th>When</th><th>Place</th><th>Device</th><th>Came from</th></tr></thead><tbody id="recent"></tbody></table></section>
+</div>
+<footer><label><input type="checkbox" id="mine"> Don’t count my own visits from this browser</label><p>Someone who comes back on another day counts as a new visitor. Places come from the internet provider, so they are approximate. Times are in Nepal time.</p></footer>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const names=(()=>{try{return new Intl.DisplayNames('en',{type:'region'})}catch{}})();
+const country=c=>{if(!c||c==='XX'||c==='T1')return 'Unknown';try{return names.of(c)}catch{return c}};
+const place=r=>{const c=country(r.country);return r.city?r.city+(r.region&&r.region!==r.city?', '+r.region:'')+', '+c:c};
+const cap=s=>s.replace(/^(post|download)-/,'').replace(/-/g,' ').replace(/^./,c=>c.toUpperCase());
+const titles={};
+const page=p=>p.startsWith('post-')?'Post: '+(titles[p]||cap(p)):p.startsWith('download-')?'Download: '+(titles[p]||cap(p)):({welcome:'Welcome',portfolio:'My portfolio',apps:'My apps and games',blog:'My blog'})[p]||p;
+const plural=(n,w)=>n.toLocaleString('en')+' '+w+(n===1?'':'s');
+const bars=(id,rows,label,color)=>{const m=Math.max(1,...rows.map(r=>r.n));$(id).replaceChildren(...(rows.length?rows.map(r=>{const d=el('div','row'),i=el('i');i.style.setProperty('--w',Math.max(2,r.n/m*100)+'%');if(color)i.style.setProperty('--c',color);d.append(el('span','',label(r)),el('b','',r.n.toLocaleString('en')),i);return d}):[el('p','none','Nothing yet in this period.')]))};
+const short=d=>new Date(d+'T00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+const NS='http://www.w3.org/2000/svg',sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+let D;
+const chart=()=>{const s=$('#chart'),W=s.clientWidth,H=230;if(!D||!W)return;const by=Object.fromEntries(D.daily.map(x=>[x.day,x])),list=[];
+for(let t=Date.parse(D.since+'T00:00Z'),e=Date.parse(D.today+'T00:00Z');t<=e;t+=864e5){const k=new Date(t).toISOString().slice(0,10);list.push(by[k]||{day:k,visitors:0,views:0})}
+const top=Math.max(1,...list.map(x=>x.visitors)),b=H-28,w=W/list.length,g=Math.min(6,w*.22),step=Math.max(1,Math.ceil(list.length/Math.max(2,Math.floor(W/90))));
+s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.replaceChildren(sv('path',{d:`M0 ${b}H${W}`,stroke:'var(--line)','stroke-width':1}));
+list.forEach((x,i)=>{const h=x.visitors/top*(b-26),bw=Math.max(1,Math.min(90,w)-g),mid=i*w+w/2;if(h)s.append(sv('rect',{x:mid-bw/2,y:b-h,width:bw,height:h,rx:Math.min(6,bw/4),fill:'var(--plum)'}));
+if((list.length-1-i)%step===0){const last=i===list.length-1&&w<60,first=i===0&&w<60,t=sv('text',{x:last?W-1:first?1:mid,y:H-6,'text-anchor':last?'end':first?'start':'middle'});t.textContent=short(x.day);s.append(t)}
+if(w>=26&&x.visitors){const t=sv('text',{x:mid,y:b-h-7,'text-anchor':'middle'});t.textContent=x.visitors;s.append(t)}
+const z=sv('rect',{x:i*w,y:0,width:w,height:b,fill:'transparent'});z.onpointerenter=z.onpointerdown=()=>{$('#tip').textContent=`${short(x.day)}: ${plural(x.visitors,'visitor')}, ${plural(x.views,'page view')}`};s.append(z)});
+$('#tip').textContent=list.length>1?'Point at a day, or tap it, to see its numbers.':''};
+const draw=()=>{for(const[k,t]of[['0','today'],['7','week'],['a','all']]){$('#n'+k).textContent=D.totals[t].visitors.toLocaleString('en');$('#v'+k).textContent=plural(D.totals[t].views,'page view')}
+const any=D.totals.all.views>0;$('#msg').hidden=any;$('#msg').textContent='No visits recorded yet. They’ll appear here as people open your site.';$('#out').hidden=!any;
+bars('#cities',D.cities,place);bars('#countries',D.countries,r=>country(r.country),'#ffd15c');bars('#pages',D.pages,r=>page(r.page));bars('#downloads',D.downloads,r=>titles[r.page]||cap(r.page),'#ffd15c');bars('#sources',D.sources,r=>r.name);bars('#devices',D.devices,r=>r.name,'#ffd15c');
+$('#recent').replaceChildren(...D.recent.map(r=>{const t=el('tr');t.append(el('td','',page(r.page)),el('td','',new Date(r.t).toLocaleString('en-GB',{timeZone:'Asia/Kathmandu',day:'numeric',month:'short',hour:'numeric',minute:'2-digit',hour12:true})),el('td','',place(r)),el('td','',r.device),el('td','',r.source||'Direct'));return t}));chart()};
+let n=0;
+const load=async d=>{const me=++n;try{const r=await fetch('/stats/data?days='+d,{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();if(me!==n)return;D=j;draw()}catch{if(me!==n)return;$('#msg').hidden=false;$('#msg').textContent='Couldn’t load the visits. Refresh the page; you may need to sign in again.'}};
+$('#range').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#range button').forEach(x=>x.setAttribute('aria-pressed',x===b));load(b.dataset.d)};
+const m=$('#mine');try{if(localStorage.getItem('not-counted')===null)localStorage.setItem('not-counted','1');m.checked=localStorage.getItem('not-counted')==='1'}catch{}
+m.onchange=()=>{try{localStorage.setItem('not-counted',m.checked?'1':'0')}catch{}};
+const ro=new ResizeObserver(chart);ro.observe($('#chart'));
+fetch('/content.json').then(r=>r.json()).then(c=>{for(const p of c.blog||[])titles['post-'+p.id]=p.title;for(const a of c.apps||[])titles['download-'+a.id]=a.name}).catch(()=>{}).finally(()=>load(30));
+}
+</script>
+</body>
+</html>

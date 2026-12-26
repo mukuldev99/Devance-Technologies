@@ -2,17 +2,18 @@
 
 My personal website: portfolio, apps and games, and blog.
 
-Live at https://mukuldev99.github.io/Devance-Technologies/
+Live at https://www.mukuldev.com.np
 
 ## How it works
 
-Plain HTML, CSS and JavaScript. There is nothing to install or build. GitHub Pages serves the `master` branch as it is.
+Plain HTML, CSS and JavaScript. There is nothing to install. Every change to `master` goes live by itself: Cloudflare runs `npm run build`, which copies the site into `dist/`, and publishes it at www.mukuldev.com.np.
 
 | File | What it holds |
 |---|---|
 | `index.html` | The whole site, including the portfolio text |
 | `content.json` | Blog posts, apps and games |
 | `img/` | App icons and screenshots |
+| `wrangler.jsonc`, `package.json`, `build.js` | Cloudflare setup. Keep these, or the domain stops updating |
 
 ## Add a blog post
 

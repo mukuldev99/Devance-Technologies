@@ -1,5 +1,12 @@
 {
-  "portfolio": [],
+  "portfolio": [
+    {
+      "title": "Chest X-ray enhancement and screening",
+      "date": "Master’s project, 2026",
+      "text": "A tool that cleans up poor-quality chest X-rays with a U-Net and screens them for 14 common findings with a CNN and Transformer model, trained on 112,120 public X-rays. You can try it in your browser.",
+      "link": "https://www.mukuldev.com.np/xray"
+    }
+  ],
   "apps": [
     {
       "id": "kagaj",

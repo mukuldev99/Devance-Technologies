@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chest X-ray Enhancement and Screening, Mukul Dev</title>
+<meta name="description" content="Try the chest X-ray enhancement and screening tool from Mukul Dev's Master's project: it cleans up a chest X-ray and screens it for 14 common findings.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chest X-ray Enhancement and Screening">
+<meta property="og:description" content="Upload a chest X-ray. The tool cleans it up and screens it for 14 common findings. A research demo from my Master's project.">
+<meta property="og:url" content="https://www.mukuldev.com.np/xray.html">
+<meta property="og:image" content="https://www.mukuldev.com.np/img/share.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.mukuldev.com.np/xray.html">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&family=Mukta:wght@400;500;600&display=swap">
+<style>
+/* Same plum colour as the portfolio, because this is a portfolio project. */
+:root{color-scheme:light dark;--plum:light-dark(#5c1849,#86306b);--ink:#fff3ee;--dark:#2b0d23;--sun:#ffd15c;--coral:#ff7d63;--display:"Reem Kufi","Mukta",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--plum);color:var(--ink);font:400 18px/1.6 Mukta,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0;overflow-wrap:break-word}h1,h2{font-family:var(--display);font-weight:500;line-height:1.08;text-wrap:balance;word-spacing:.14em}
+a{color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.in{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.home{display:inline-flex;align-items:center;gap:6px;margin-top:28px;text-decoration:none;font-weight:500;opacity:.85}.home:hover{opacity:1}.home svg{width:18px;height:18px}
+header{padding-bottom:clamp(28px,5vw,56px)}
+h1{font-size:clamp(40px,7vw,84px);margin-top:clamp(26px,5vw,56px);letter-spacing:-.02em}
+.lead{font-size:clamp(19px,1.4vw + 10px,24px);max-width:46em;margin-top:18px}
+.soft{opacity:.82}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:clamp(26px,4vw,40px) 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{background:rgba(255,255,255,.08);border-radius:22px;padding:20px 22px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--dark);font:600 18px/1 var(--display);margin-bottom:10px}
+.steps h3{font:500 21px/1.2 var(--display)}
+.tool{background:#fff;color:var(--dark);border-radius:28px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.25)}
+.tool iframe{display:block;width:100%;height:1650px;border:0;background:#fff}
+@media(max-width:700px){.tool iframe{height:2300px}}
+.bar{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center;padding:14px 22px;background:#f6ecef;font-size:16px}
+.bar a{font-weight:600}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.tips div{border:1.5px solid rgba(255,243,238,.35);border-radius:22px;padding:18px 22px}
+.tips h3{font:500 20px/1.25 var(--display);margin-bottom:6px}
+.warn{margin-top:22px;background:var(--sun);color:var(--dark);border-radius:22px;padding:18px 22px}
+.warn b{font-family:var(--display);font-weight:600}
+.how{padding:clamp(40px,6vw,72px) 0}
+.how h2{font-size:clamp(30px,4vw,48px)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+.facts div{background:rgba(255,255,255,.08);border-radius:22px;padding:18px 22px}
+.facts b{display:block;font:500 clamp(26px,3vw,36px)/1.1 var(--display);color:var(--sun)}
+footer{padding:0 0 48px;font-size:16px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<a class="home" href="/#portfolio"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3L5 9l6 6"/></svg>Portfolio</a>
+<h1>Chest X&#8209;ray enhancement and screening</h1>
+<p class="lead">Upload a chest X&#8209;ray and this tool cleans it up and checks it for 14 common findings, such as fluid around the lungs or an enlarged heart. I built it for my Master’s project at IOE, Pulchowk Campus.</p>
+<ol class="steps">
+<li><h3>Upload</h3><p class="soft">Choose a frontal chest X&#8209;ray as a PNG, JPG or DICOM file.</p></li>
+<li><h3>Analyse</h3><p class="soft">Press Analyse. The answer takes a few seconds.</p></li>
+<li><h3>Read the results</h3><p class="soft">You see the cleaned-up image, the findings it flagged, and where the model looked.</p></li>
+</ol>
+</div></header>
+
+<main><div class="in">
+<div class="tool">
+<iframe src="https://mukuldev99-xrayenhancement.hf.space" title="Chest X-ray enhancement and screening tool" allow="clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<div class="bar"><span>If the tool stays blank, it is waking up. Give it about a minute.</span><a href="https://huggingface.co/spaces/mukuldev99/xrayenhancement" target="_blank" rel="noopener">Open it in a new tab</a></div>
+</div>
+
+<div class="tips">
+<div><h3>Use the original image file</h3><p class="soft">A phone photo of an X&#8209;ray film or a screen looks very different from the images the model learned from, so its results would not be reliable.</p></div>
+<div><h3>It may need a minute</h3><p class="soft">The tool sleeps when nobody is using it. The first visit after a quiet spell wakes it up, which takes about a minute.</p></div>
+</div>
+<p class="warn"><b>For research and learning only.</b> This is not a medical device. It was trained on public data from the USA and hasn’t been tested in hospitals in Nepal. Never use it to diagnose or treat anyone. Every X&#8209;ray must be read by a qualified doctor.</p>
+</div></main>
+
+<section class="how"><div class="in">
+<h2>How it works</h2>
+<p class="lead">Many X&#8209;rays in busy or rural hospitals are blurry, noisy or badly exposed. I wanted to know whether cleaning up an image first helps a computer read it. So the tool has two parts.</p>
+<div class="facts">
+<div><b>U&#8209;Net</b><p class="soft">An image-cleaning network. It removes noise and blur and fixes the contrast.</p></div>
+<div><b>CNN + Transformer</b><p class="soft">A ResNet-50 combined with a Vision Transformer that scores 14 findings.</p></div>
+<div><b>112,120</b><p class="soft">Chest X&#8209;rays from the public NIH ChestX&#8209;ray14 dataset were used for training and testing.</p></div>
+<div><b>0.805</b><p class="soft">Average AUC on the official test set, close to the best published results on this dataset.</p></div>
+</div>
+</div></section>
+
+<footer><div class="in"><p class="soft">Mukul Dev, Master’s project, “CNN and Transformer Based Chest X&#8209;Ray Image Enhancement and Classification”. <a href="/#portfolio">Back to my portfolio</a></p></div></footer>
+<script>
+/* Anonymous visit counter, the same as on the main site: no cookies. */
+try{if(/(^|\.)mukuldev\.com\.np$|\.workers\.dev$/.test(location.hostname)&&localStorage.getItem('not-counted')!=='1')navigator.sendBeacon('/api/hit',JSON.stringify({page:'xray',from:document.referrer}))}catch{}
+</script>
+</body>
+</html>

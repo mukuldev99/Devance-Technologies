@@ -3,7 +3,7 @@
 import statsPage from './stats.html'
 import { isOwner } from './access.js'
 
-const PAGE = /^(welcome|portfolio|apps|blog|(post|download)-[a-z0-9-]{1,60})$/
+const PAGE = /^(welcome|portfolio|apps|blog|xray|(post|download)-[a-z0-9-]{1,60})$/
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|monitor|facebookexternalhit/i
 const MAX_PER_VISITOR = 200 // views a day; stops someone flooding the counter
 

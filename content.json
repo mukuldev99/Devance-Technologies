@@ -75,6 +75,44 @@
       "art": "relay"
     },
     {
+      "id": "xraylens",
+      "name": "X-ray Lens",
+      "kind": "App",
+      "version": "1.0",
+      "size": "29.9 MB",
+      "android": "Android 7 or newer",
+      "color": "#5C1849",
+      "tint": [
+        "#f3e6ee",
+        "#1b0917"
+      ],
+      "icon": "img/xray.png",
+      "link": "https://github.com/mukuldev99/xray-app/releases/latest/download/xray-lens.apk",
+      "text": "The app from my Master’s project. Choose a chest X-ray and X-ray Lens cleans it up and checks it for 14 common findings, such as fluid around the lungs or an enlarged heart.",
+      "features": [
+        "Cleans up noisy, blurry or badly exposed X-rays",
+        "Scores 14 findings, each against its own threshold",
+        "Shows where the model looked",
+        "Opens PNG, JPG and DICOM files",
+        "Pinch to zoom into every image"
+      ],
+      "note": "For research and learning only. It is not a medical device, and it needs internet because the X-ray is analysed on the project’s server. To update it, uninstall the old version first.",
+      "shots": [
+        [
+          "img/xray-1.webp",
+          "An original chest X-ray"
+        ],
+        [
+          "img/xray-2.webp",
+          "The same X-ray with heavy noise and blur"
+        ],
+        [
+          "img/xray-3.webp",
+          "The X-ray after the U-Net cleaned it up"
+        ]
+      ]
+    },
+    {
       "id": "timepass",
       "name": "Timepass Express",
       "kind": "Game",

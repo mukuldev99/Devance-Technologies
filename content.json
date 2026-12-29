@@ -88,7 +88,7 @@
       ],
       "icon": "img/xray.png",
       "link": "https://github.com/mukuldev99/xray-app/releases/latest/download/xray-lens.apk",
-      "text": "The app from my Master’s project. Choose a chest X-ray and X-ray Lens cleans it up and checks it for 14 common findings, such as fluid around the lungs or an enlarged heart.",
+      "text": "Developed in my Master’s project at IOE, Pulchowk Campus. Choose a chest X-ray, and it cleans up the image and screens it for 14 common findings.",
       "features": [
         "Cleans up noisy, blurry or badly exposed X-rays",
         "Scores 14 findings, each against its own threshold",

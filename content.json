@@ -113,6 +113,45 @@
       ]
     },
     {
+      "id": "dayline",
+      "name": "Dayline",
+      "kind": "App",
+      "version": "2.0",
+      "size": "1.4 MB",
+      "android": "Android 8 or newer",
+      "color": "#7E2F22",
+      "tint": [
+        "#f7ece7",
+        "#24110d"
+      ],
+      "icon": "img/dayline.png",
+      "link": "https://github.com/mukuldev99/downloads/raw/main/dayline.apk",
+      "text": "A calm, minimal home screen for your phone. It shows your day first, with a line that fills as the days go by, and keeps your apps out of the way.",
+      "features": [
+        "Six apps of your choice, and folders",
+        "Nepali and English dates, festivals and days left",
+        "Focus hours that close distracting apps",
+        "Screen time, notes and a widgets page",
+        "Fingerprint or PIN for chosen apps",
+        "No ads, no purchases and no internet access"
+      ],
+      "note": "Focus and the fingerprint check work for apps you open from Dayline, not from notifications. Double-tap to lock and screen time need extra access in Android settings.",
+      "shots": [
+        [
+          "img/dayline-1.webp",
+          "Dayline home screen in black, with the Nepali date, days left in the month and six apps"
+        ],
+        [
+          "img/dayline-2.webp",
+          "Home screen in green with a second city’s time and a note"
+        ],
+        [
+          "img/dayline-3.webp",
+          "Focus settings with distracting apps, focus hours and reminders"
+        ]
+      ]
+    },
+    {
       "id": "timepass",
       "name": "Timepass Express",
       "kind": "Game",

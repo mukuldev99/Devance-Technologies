@@ -37,6 +37,8 @@ The `id` becomes the post's link, so don't change it later. `cover` and `spoiler
 
 Replace the APK in the [downloads release](https://github.com/mukuldev99/downloads/releases/tag/apps) using the same file name, then change `version` and `size` in `content.json`.
 
+Dayline's APK is a file in the [downloads repo](https://github.com/mukuldev99/downloads) itself, so replace `dayline.apk` there instead.
+
 ## Visitor counter
 
 Each page view saves the time, page, approximate place, device type and the site the visitor came from. IP addresses are never stored, and there are no cookies. The results are at `/stats`, which only the owner can open after signing in through Cloudflare Access.

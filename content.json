@@ -161,6 +161,49 @@
       ]
     },
     {
+      "id": "sevenplates",
+      "name": "Seven Plates",
+      "kind": "App",
+      "version": "1.0",
+      "size": "825 KB",
+      "android": "Android 8 or newer",
+      "color": "#A8380C",
+      "tint": [
+        "#fdeee6",
+        "#2a1209"
+      ],
+      "icon": "img/sevenplates.png",
+      "link": "https://github.com/mukuldev99/downloads/raw/main/SevenPlates-1.0.apk",
+      "text": "A gym coach for seven days a week. Pick the day and how long you have, and it guides you through the warm-up, weights, rests and cool-down one step at a time.",
+      "features": [
+        "A 3D figure shows each move, with the working muscles in orange",
+        "Workouts from 20 to 90 minutes, for the gym or home with dumbbells",
+        "Coach voice, gym music and rest timers",
+        "Records your sets, body weight and selfies",
+        "Suggests the next weight from how each exercise felt",
+        "No ads, no account, and it works offline"
+      ],
+      "note": "Your history and selfies stay only on your phone, so uninstalling the app deletes them. Starting weights are a guess, so go lighter if a set feels heavy, and stop if something hurts.",
+      "shots": [
+        [
+          "img/sevenplates-1.webp",
+          "Legs day in yellow, with a round dial set to 45 minutes"
+        ],
+        [
+          "img/sevenplates-2.webp",
+          "Barbell squat shown by a 3D figure with the thighs in orange, 10 reps at 45 kg"
+        ],
+        [
+          "img/sevenplates-3.webp",
+          "Rest timer, with buttons to say how the exercise felt"
+        ],
+        [
+          "img/sevenplates-4.webp",
+          "Progress page with workouts this week and a body weight chart"
+        ]
+      ]
+    },
+    {
       "id": "timepass",
       "name": "Timepass Express",
       "kind": "Game",

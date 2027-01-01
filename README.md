@@ -37,7 +37,7 @@ The `id` becomes the post's link, so don't change it later. `cover` and `spoiler
 
 Replace the APK in the [downloads release](https://github.com/mukuldev99/downloads/releases/tag/apps) using the same file name, then change `version` and `size` in `content.json`.
 
-Dayline's APK is a file in the [downloads repo](https://github.com/mukuldev99/downloads) itself, so replace `dayline.apk` there instead.
+Dayline's APK is a file in the [downloads repo](https://github.com/mukuldev99/downloads) itself, so replace `dayline.apk` there instead. Seven Plates works the same way, but its file name includes the version, so change its `link` too.
 
 ## Visitor counter
 

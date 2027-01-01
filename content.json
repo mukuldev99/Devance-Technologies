@@ -52,8 +52,8 @@
       "id": "relay",
       "name": "Relay",
       "kind": "App",
-      "version": "1.1.1",
-      "size": "30.2 MB",
+      "version": "1.2.0",
+      "size": "23.8 MB",
       "android": "Android 8 or newer",
       "color": "#2F5D62",
       "tint": [
@@ -61,7 +61,7 @@
         "#1b0917"
       ],
       "icon": "img/relay.png",
-      "link": "https://github.com/mukuldev99/downloads/releases/download/apps/Relay.apk",
+      "link": "https://github.com/mukuldev99/downloads/raw/main/Relay.apk",
       "text": "A simple to-do app for planning your day and keeping your lists in order. It works offline, and you can use it as a guest.",
       "features": [
         "My Day, to plan just today",
@@ -71,8 +71,12 @@
         "Calendar with English and Nepali dates",
         "A home screen widget"
       ],
-      "note": "As a guest, your tasks stay only on your phone, so uninstalling the app deletes them.",
-      "art": "relay"
+      "note": "As a guest, your tasks stay only on your phone, so uninstalling the app deletes them. If you have version 1.1.1, uninstall it before installing this one.",
+      "shots": [
+        ["img/relay-1.webp", "My Day in Relay, with a thought for today and a box to add a task"],
+        ["img/relay-2.webp", "Calendar for January 2027 showing English and Nepali dates together"],
+        ["img/relay-3.webp", "Lists screen with Important, Priority, Next 7 days, Planned, All tasks and Completed"]
+      ]
     },
     {
       "id": "xraylens",

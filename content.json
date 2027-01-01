@@ -197,6 +197,15 @@
   ],
   "blog": [
     {
+      "id": "job-and-masters",
+      "title": "Full-time job, Master’s degree, and who is cooking dinner?",
+      "date": "2027-01-01",
+      "tag": "Weekly",
+      "cover": "dinner",
+      "summary": "Almost two years of office by day, class by evening and cooking by night. It was difficult, and I’m glad I did it.",
+      "text": "Almost two years ago, I looked at my full-time job and thought, “You know what this needs? Exams.”\n\nSo I joined a Master’s program.\n\n## A normal day\n\nIn the morning, I went to work. Full day, full job.\n\nIn the evening, when normal people were going home, I went to class. Two to three hours of it. The teacher was explaining something important, and my brain was still at the office looking for its bag.\n\nThen I finally reached home, tired and hungry, and remembered one more thing.\n\nI was also the cook.\n\nYou can finish a full day of work and three hours of engineering, and the rice will still ask, “So, are we doing this or not?”\n\nAfter dinner came the dishes. The dishes didn’t care about my degree.\n\n## It was difficult\n\nI won’t pretend it was all jokes. Some days were really long. There were evenings when I wanted to skip class, go home and sleep until the next semester.\n\n“I’ll study after dinner” became the biggest lie I told myself. After dinner, the bed gave a much better lecture.\n\nAnd weekends weren’t really holidays. They were just the place where I kept everything I didn’t finish during the week.\n\n## But it was a good experience\n\nSomewhere in the middle of all that, things started to connect. Something from class would make sense at work, and something from work would make sense in class.\n\nI also learned to use small pockets of time, to ask for help earlier, and to accept that some days “good enough” really is good enough.\n\nAnd my cooking improved. Nobody gives you marks for that, but they should.\n\n## Where I am now\n\nThe thesis is going on now. It’s a different kind of difficult. There’s no class to attend and no bell to tell you it’s over. Just you, your laptop, and a file called “final_final_2”.\n\nBut when I look back at almost two years of work, class and cooking, I’m happy I started. It was tiring, and it was worth it.\n\nIf you’re doing a job and a degree together, I see you. Eat something proper, sleep when you can, and don’t trust “I’ll study after dinner.”\n\nNow excuse me. The rice is calling."
+    },
+    {
       "id": "bad-xrays",
       "title": "I taught a computer to read bad X-rays",
       "date": "2026-12-26",
